@@ -1,0 +1,6 @@
+*.exe
+*.test
+vendor/
+go.work
+.DS_Store
+.idea/
